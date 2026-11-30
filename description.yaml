@@ -1,0 +1,23 @@
+---
+group:  
+  - name: Reshi Neupane
+    netid: RN335
+  - name: Pariskrit Acharya 
+    netid: PA373
+  - name:  Ahlaam Sebri
+    netid: ANS264
+  - name: Raman Khanal 
+    netid: RK677
+pm:
+  name: Kenza Daoudi
+  netid: KD497
+publish: true
+title: "ERROR 423"
+git-repo: "https://github.coecis.cornell.edu/rn335/final_project/tree/main"
+demo-video-url: "https://youtu.be/t3bvuyZFqbw"
+desc: >
+  You wake up. Lights beam into your eyes, blinding you with rays. As you 
+  get accustomed to the ligts, you look around and find yourself in an unfamilar room.
+  There are many doors around with with odd shapes and colors. As you focous in on one, 
+  you see it has 3 colored locks. Right above the door, there is a LED display
+  flasing back and fourth between 'ERROR 423' and 'LOCKED'. What do you do?

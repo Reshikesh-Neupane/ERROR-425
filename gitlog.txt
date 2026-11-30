@@ -1,0 +1,1107 @@
+commit 4e58d6cadd353e27a629a640a49f4097ee10e296
+Author: pa373 <pa373@cornell.edu>
+Date:   Fri May 16 00:39:12 2025 -0400
+
+    adding yt video to yaml file
+
+commit 1395b08b7557219d5ca14a8676a611ccf6ad665e
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Thu May 15 23:00:43 2025 -0400
+
+    final ^ five
+
+commit 1b7ee0303b6a5f09096e214f78c94121ccefa70c
+Merge: 0ff358c 8761cca
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Thu May 15 22:58:32 2025 -0400
+
+    Merge branch 'main' of github.coecis.cornell.edu:rn335/final_project
+
+commit 0ff358c9ad049166ff7e2057e6982e6b7c0e0eec
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Thu May 15 22:58:14 2025 -0400
+
+    final final final commit
+
+commit 8761ccaa6319789cc7e80abe81827ae7c3f1a0b4
+Merge: 82a821b ed0a158
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Thu May 15 22:27:23 2025 -0400
+
+    Merge branch 'main' of github.coecis.cornell.edu:rn335/final_project
+
+commit 82a821b059e74f8cc2e1c7328fba8ca31896cdfb
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Thu May 15 22:26:11 2025 -0400
+
+    added loc.txt file.
+
+commit ed0a1583677c91e13d6b6cb3c68401a58b952b83
+Merge: 807e80a 3a5c57f
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Thu May 15 22:21:12 2025 -0400
+
+    Merge branch 'main' of github.coecis.cornell.edu:rn335/final_project
+
+commit 807e80a9377d5ce49f176f0b2e21cedc10d7b98d
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Thu May 15 22:20:50 2025 -0400
+
+    Removed main1 and renamed main2 to main
+
+commit 3a5c57f2f9db0abda62e3ab2f7b30a5354224c04
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Thu May 15 22:19:39 2025 -0400
+
+    updated install file.
+
+commit 969077e4428c4c9718ecd7955964b6e03f4675eb
+Merge: 512968b 2f5e5d0
+Author: Raman Khanal <rk677@cornell.edu>
+Date:   Thu May 15 21:56:41 2025 -0400
+
+    Merge branch 'main' of github.coecis.cornell.edu:rn335/final_project
+
+commit 512968b9e2455301451be61407216557c25bf800
+Author: Raman Khanal <rk677@cornell.edu>
+Date:   Thu May 15 21:53:55 2025 -0400
+
+    Deleted coverage.
+
+commit 2f5e5d01fac9dc73af95117b5f496f189c445019
+Merge: 8815a99 f80a76a
+Author: pa373 <pa373@cornell.edu>
+Date:   Thu May 15 21:50:28 2025 -0400
+
+    Merge branch 'main' of github.coecis.cornell.edu:rn335/final_project
+
+commit 8815a997e5b956bbbc84adba82152feeb2647e86
+Author: pa373 <pa373@cornell.edu>
+Date:   Thu May 15 21:48:38 2025 -0400
+
+    changed one of the red paper's codes
+
+commit f80a76a0c3cf71e9447f4229492c1a78d2a65a07
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Thu May 15 21:47:47 2025 -0400
+
+    Fix the ref to main and intros
+
+commit 5ed9caba27a3e81eb18e54ec9afbce55cfdad82b
+Author: pa373 <pa373@cornell.edu>
+Date:   Thu May 15 21:02:18 2025 -0400
+
+    Final changes and cleanup
+
+commit 27a4cabba81c8698d09deecce5a2d23a14f55a00
+Merge: ce91cbf 1236fa5
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Thu May 15 20:55:44 2025 -0400
+
+    Merge branch 'main' of github.coecis.cornell.edu:rn335/final_project
+
+commit ce91cbf16dc4f8a41839ec6443bf732c015df5a3
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Thu May 15 20:55:21 2025 -0400
+
+    Added the proper transition to loop rooms
+
+commit 1236fa5a75d44943a8d32313776cddb24795b1c0
+Author: pa373 <pa373@cornell.edu>
+Date:   Thu May 15 20:55:16 2025 -0400
+
+    cleanup and spellchecking
+
+commit 1cd117f32c2c652ffe586faf1224e7453b81d495
+Merge: b481837 f073117
+Author: pa373 <pa373@cornell.edu>
+Date:   Thu May 15 20:38:37 2025 -0400
+
+    Merge branch 'main' of github.coecis.cornell.edu:rn335/final_project
+
+commit b48183778f4532708ee83c9ed777d0ee4dbf9278
+Author: pa373 <pa373@cornell.edu>
+Date:   Thu May 15 20:38:27 2025 -0400
+
+    added hints for rooms 1-5
+
+commit f07311700676b4bae1530ab734c10b6fca0d0ec1
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Thu May 15 20:37:40 2025 -0400
+
+    Added hints for room 6-9.
+
+commit 37cbd388d2f270f4c81f6713b70cbc9c2a43a15b
+Merge: bbf939c b712e44
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Thu May 15 20:12:53 2025 -0400
+
+    Merge branch 'main' of github.coecis.cornell.edu:rn335/final_project
+
+commit bbf939cf891a2e7fdeeaf0e75c65c29e7fc8c6f2
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Thu May 15 20:12:21 2025 -0400
+
+    added sign to room 1 wall north.
+
+commit b712e44436522995ecdb2d567f65a4af17748a22
+Author: pa373 <pa373@cornell.edu>
+Date:   Thu May 15 20:09:04 2025 -0400
+
+    fixing problem where splashing water bucket on circuit board doesn't empty it
+
+commit a29ffef0fcfaa4e20d7572ca7e4dfb809e0ff53c
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Thu May 15 20:04:19 2025 -0400
+
+    fixed circit bugs
+
+commit 98c52a3c00d871c1b64c648518beeb4d977ef8d3
+Merge: d31a0a9 5798908
+Author: pa373 <pa373@cornell.edu>
+Date:   Thu May 15 19:52:22 2025 -0400
+
+    Merge branch 'main' of github.coecis.cornell.edu:rn335/final_project
+
+commit d31a0a9b53520b678041950e98dffdb2ea0f8e4d
+Author: pa373 <pa373@cornell.edu>
+Date:   Thu May 15 19:51:52 2025 -0400
+
+    implemented trapdoor
+
+commit 5798908e535fb9029ca4e8a3a4d1e40af15b66ad
+Merge: bd127b9 5f05031
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Thu May 15 19:48:12 2025 -0400
+
+    merging changes.
+
+commit bd127b9797367011282c2216c1d3a9a03c1071ac
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Thu May 15 19:46:19 2025 -0400
+
+    added explanation slide
+
+commit 5f050319af023c92497f8da626163ffa8a4929c9
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Thu May 15 19:45:54 2025 -0400
+
+    Took out a print statment used for testing
+
+commit f63f9f375d28897bfef1246d86ef64162f55b738
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Thu May 15 19:44:19 2025 -0400
+
+    Locked the main door until all locker are gone
+
+commit 0cfbbcc069ed168fae466756aea5b94655955b24
+Author: pa373 <pa373@cornell.edu>
+Date:   Thu May 15 17:36:59 2025 -0400
+
+    Corrected description for filling empty water bucket with water
+
+commit b1e6f72328b0c67a8e995b097dbc196cc8578a09
+Merge: 8906885 f374cb3
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Thu May 15 17:07:05 2025 -0400
+
+    Merge branch 'main' of github.coecis.cornell.edu:rn335/final_project
+
+commit 89068851147747cb2d56840a65e79c518a6bc73e
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Thu May 15 17:06:47 2025 -0400
+
+    Fixed bugges with sink
+
+commit f374cb3c7aa5587c70ca22d4fa6a5dc186867445
+Merge: 0491177 50a7192
+Author: Raman Khanal <rk677@cornell.edu>
+Date:   Thu May 15 17:04:14 2025 -0400
+
+    Merge branch 'main' of github.coecis.cornell.edu:rn335/final_project
+
+commit 0491177d873c47481888090e50c49b88cb14481d
+Author: Raman Khanal <rk677@cornell.edu>
+Date:   Thu May 15 16:53:44 2025 -0400
+
+    Added outro animation
+
+commit 50a719271e0e503aba0eb2d7c3008a53e5923623
+Merge: 125e95e a128411
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Thu May 15 16:39:46 2025 -0400
+
+    Merge branch 'main' of github.coecis.cornell.edu:rn335/final_project
+
+commit 125e95ef150940397e7359eff0c97bf20e630c1f
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Thu May 15 16:39:04 2025 -0400
+
+    finished citations.
+
+commit a128411a9695e68169c3243a43f382bd38ad5fec
+Author: pa373 <pa373@cornell.edu>
+Date:   Thu May 15 16:28:01 2025 -0400
+
+    testing sink with dummy glue and knob in inventory
+
+commit a36bfcf377a4378e320bb5d53800f88f35a7896c
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Thu May 15 16:06:57 2025 -0400
+
+    finished half of the citations.
+
+commit 7670f19f17d553c88b7e7e39b1be3ae184b1481e
+Author: pa373 <pa373@cornell.edu>
+Date:   Thu May 15 15:39:58 2025 -0400
+
+    implemented sink puzzle, added of_list function to Inventory
+
+commit d55ab51627d51ec2ffb303b8764067024ccb14f8
+Author: pa373 <pa373@cornell.edu>
+Date:   Thu May 15 14:54:16 2025 -0400
+
+    spelling cleanup
+
+commit 55cd2b56cee6834c853e21e0f0340ea52810caa1
+Merge: e96f649 70cd31e
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Thu May 15 14:36:45 2025 -0400
+
+    Merge branch 'main' of github.coecis.cornell.edu:rn335/final_project
+
+commit e96f649b000197bcbfeb8f3cb5d5a66c8c6ff55f
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Thu May 15 14:34:26 2025 -0400
+
+    Added the input for each locks for main door
+
+commit 70cd31eaa79f88fd94c7a641a453e71e1a36cf50
+Author: pa373 <pa373@cornell.edu>
+Date:   Thu May 15 14:34:14 2025 -0400
+
+    partial implementation of sink puzzle
+
+commit eac583dd859b48e6b2fec5a5597459d0ef17d63c
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Thu May 15 14:09:54 2025 -0400
+
+    refactored the code a bit
+
+commit 67b9f818795041083c179896c5f9c7d0ee354803
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Thu May 15 08:52:07 2025 -0400
+
+    Implmented all but one of the puzzles and tools
+
+commit 1df15a0453d5e0be0325eb4628864c90e597dd39
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Thu May 15 08:19:20 2025 -0400
+
+    Added a lot of the puzzles and items into the game
+
+commit f1ffececfadf9060452227407ea9f67a0c1b13da
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Thu May 15 06:48:09 2025 -0400
+
+    added green background for text
+
+commit d401f886d37fefce1dd39fb29a832eb99c1a08f5
+Merge: 5e6eeaf a4843d8
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Thu May 15 06:26:55 2025 -0400
+
+    Merge branch 'main' of github.coecis.cornell.edu:rn335/final_project
+
+commit 5e6eeaf4a91912498e015688029f106251031b87
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Thu May 15 06:26:29 2025 -0400
+
+    added loader_interactable and changed dimensions.
+
+commit a4843d8b6d66b0cfd05fa0d90540aaf2385f689f
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Thu May 15 06:25:31 2025 -0400
+
+    Did stuff
+
+commit 9f4da24ed7356040619e7695733316775f2843d0
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Thu May 15 04:46:12 2025 -0400
+
+    added couch to room 4.
+
+commit 8db44284180af8597d79c598e26d813e2839a0c9
+Merge: 9890a92 c9fbe80
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Thu May 15 04:34:12 2025 -0400
+
+    finished adding images to buttons.
+
+commit 9890a923400a01783562f730211755bee6979807
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Thu May 15 04:31:23 2025 -0400
+
+    finished adding images to buttons.
+
+commit c9fbe80e310b4bdde3e795ebfca32e3d3e2fe290
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Thu May 15 04:20:33 2025 -0400
+
+    Completed the bamboo puzzle implementation
+
+commit 622ee966f2863a476e33ccf4e6359c1284bb305b
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Thu May 15 03:42:09 2025 -0400
+
+    Changed the code so it no longer crashes when
+    looking at MainS wall
+
+commit de300d801e8b59ad763a42197b774fb999298d0e
+Author: pa373 <pa373@cornell.edu>
+Date:   Thu May 15 03:11:58 2025 -0400
+
+    readded rooms 5-9 (?)
+
+commit 7bfca1b4a8a798fc16a696bb7893429d92b3f1d8
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Thu May 15 03:06:00 2025 -0400
+
+    something.
+
+commit 94e77b1e50edc5f1e73ec6516777c51c3e1243b3
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Thu May 15 01:41:01 2025 -0400
+
+    Implement rooms 4 5 6 and 7.
+
+commit e6eeb81f2357f272694db92149f7ee1c23148b9a
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Wed May 14 23:30:47 2025 -0400
+
+    copied over main1 to main2 and other stuff
+
+commit cbcbd00e4b08501ee526300d42d5ba7b663527be
+Merge: 882fb5c e9b4388
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Wed May 14 15:59:16 2025 -0400
+
+    Merge branch 'main' of github.coecis.cornell.edu:rn335/final_project
+
+commit 882fb5ca8245ed06e08a01df708a55d98dddb36a
+Merge: 93d0d48 d0c19e6
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Wed May 14 15:57:46 2025 -0400
+
+    added locks room 1. need to fix dimensions room 3.
+
+commit e9b438839f2671974c1f9870c618be40d2b7733f
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Wed May 14 15:55:16 2025 -0400
+
+    finished the function for the vault room
+
+commit 93d0d489ed91a0cc88c294e02a1f74ba32570c7b
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Wed May 14 15:54:13 2025 -0400
+
+    Added locks to room 1. need to fix dimensions for room 3.
+
+commit d0c19e652bd0ea38d2175e5b168789ce3a8bf962
+Merge: 577eeeb 0ef9a4c
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Wed May 14 15:28:58 2025 -0400
+
+    Merge branch 'main' of github.coecis.cornell.edu:rn335/final-project
+
+commit 577eeebee169ed4ea55c8ae02b2231828ee0a4fc
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Wed May 14 15:28:22 2025 -0400
+
+    Added function for the valut room in backend
+
+commit 0ef9a4cb8e29d416207a222331857f960f7006d5
+Merge: aabd104 45b43aa
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Wed May 14 15:25:06 2025 -0400
+
+    added images to buttons for room 3.
+
+commit aabd104ad48a0ce0683b45a6b97915bdf4b82ee8
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Wed May 14 15:24:13 2025 -0400
+
+    added images to buttons for room 3.
+
+commit 45b43aa008ac566f9846d75514d40e8e54372122
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Wed May 14 14:40:27 2025 -0400
+
+    Changed the image of the clock
+    
+    - What Pari wrote in the back end didn't line up
+    with what time the clock was pointing at.
+    
+    - added a new clock that does match up
+
+commit a686280671c8706c6198f27d02d11b2ff64594c0
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Wed May 14 14:14:57 2025 -0400
+
+    One small spelling error
+
+commit cc616a563762b38ae51c23182b5b622180cb128e
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Wed May 14 14:12:00 2025 -0400
+
+    Added tools for bucket and bamboo
+    
+    - added the approprate response for some cases
+
+commit b54e4e587cfd629ce7b8393c402936a70489ace1
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Wed May 14 13:43:57 2025 -0400
+
+    Finished inventory and fix small inconsistenties
+    
+    - figured out the 2 clicks bug
+
+commit b92204a16ab0113ae59ff31e14515417595eb9fc
+Author: Raman Khanal <rk677@cornell.edu>
+Date:   Wed May 14 12:54:56 2025 -0400
+
+    Room 1 and 2 images complete.
+
+commit 5511d41067a46521a8aaaa19ebb8e2e6addbb4a2
+Merge: 92215d0 14841d2
+Author: pa373 <pa373@cornell.edu>
+Date:   Wed May 14 02:14:14 2025 -0400
+
+    Merge branch 'main' of github.coecis.cornell.edu:rn335/final_project
+
+commit 92215d09f7fae8350aeb2d0a6e7084eda2d5d53f
+Author: pa373 <pa373@cornell.edu>
+Date:   Wed May 14 02:13:54 2025 -0400
+
+    Added items tools and descriptions for first 3 rooms in the backend
+
+commit 14841d20b0c7782ddec4b59dea3b32355b8f9363
+Author: Raman Khanal <rk677@cornell.edu>
+Date:   Wed May 14 01:21:54 2025 -0400
+
+    Added a few more images to random rooms.
+
+commit 98218d64a3989a7f8d5e3141ec22d566c261ecd5
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Tue May 13 21:24:37 2025 -0400
+
+    Added inventory
+    
+    - altered some lib file to better fit my need
+    
+    - altered test accordingly
+
+commit b74f3a1c511cb095ea2ed2be92df65f3272b2d26
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Tue May 13 18:54:50 2025 -0400
+
+    reimplemented home page.
+
+commit 28e71f354382fc5b8c6a57f6519e67cc4c5c3aa8
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Tue May 13 18:35:51 2025 -0400
+
+    finished intro slide. going to fix home page.
+
+commit 31e26fe5951f950e2e1a5898a566e0b48523d25e
+Merge: 37383c4 1529c15
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Tue May 13 15:10:35 2025 -0400
+
+    Merging back end with front
+
+commit 1529c151f87794dbc9e0ffe2b3ee767990d97636
+Author: Raman Khanal <rk677@cornell.edu>
+Date:   Tue May 13 14:59:30 2025 -0400
+
+    Removed coverage.
+
+commit f246046751d55d21c54a969fdcb54e6903214cd3
+Author: Raman Khanal <rk677@cornell.edu>
+Date:   Tue May 13 14:58:12 2025 -0400
+
+    Added images for first room. One wall left in room 1.
+
+commit 37383c4291a14bab371a11567470b3b20e040f7b
+Author: pa373 <pa373@cornell.edu>
+Date:   Tue May 13 14:41:45 2025 -0400
+
+    added main2 to bin
+
+commit c10ef27b479a72053886d76db011911d5befb900
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Mon May 12 22:42:55 2025 -0400
+
+    Added 4 more rooms and added the transtions
+
+commit aaab943ae5379fbfe9049cf2f600bed24bd4dd8c
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Sat May 10 18:17:11 2025 -0400
+
+    small grammatic error in the text
+
+commit 893ee1711f7a3bc11bda5fc03ebb050e62a1a586
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Sat May 10 18:14:03 2025 -0400
+
+    Added images to the first room
+
+commit 4ea0799ae98294bb1ee3b2b47985fb6f9ea1ea74
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Sat May 10 16:47:14 2025 -0400
+
+    refactored lots of code, cut down about 150ish
+    
+    - adding more functions that help with loading
+    images
+
+commit c6b355319c1c41cefa517436674e8baa590b2e19
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Sat May 10 15:01:54 2025 -0400
+
+    Added compasses and positioned them properly
+
+commit 4a91d916f5bce72e0d7ef2f5f45480e8ff36c916
+Author: Raman Khanal <rk677@cornell.edu>
+Date:   Wed May 7 22:50:57 2025 -0400
+
+    Implemented testing for all files.
+    
+    - Reached 96% Bisect Test Coverage.
+
+commit b90224467cac6bc312dcf362f72ece81425fac9b
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Wed May 7 12:14:07 2025 -0400
+
+    room 5 complete.
+
+commit fc780e9016f4d949914e2f49b5f827ff8ced898b
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Wed May 7 11:47:50 2025 -0400
+
+    finished room 4
+
+commit cb7833b371cd9eadeb7edcd6e65c5c049a892eb9
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Wed May 7 01:28:16 2025 -0400
+
+    forgot to change home page start button.
+
+commit 2bc4432ff1098e3af0fcd1b6b556bad8983e8a2f
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Wed May 7 01:27:23 2025 -0400
+
+    room 2 finished
+
+commit 210aee6d17dab1127632be59fea10905ca5c532e
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Wed May 7 00:59:40 2025 -0400
+
+    room 1 finished
+
+commit 5095f05c8bd6a67f0ad56e6217889e6e88323da2
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Wed May 7 00:38:33 2025 -0400
+
+    finished adding buttons for room 3
+
+commit 29b6b01b617657fe4374f41ff5d14d91506e5e82
+Author: Raman Khanal <rk677@cornell.edu>
+Date:   Wed May 7 00:37:49 2025 -0400
+
+    Added more tests:
+    
+    - Specifically added tests for Wall.
+    - Began tests for Room (found that there is a potential change we might need to make in terms of the Room.ml code to have the tests not be so redundant.
+
+commit 22a025ac8cf9670ce549a79a4166e9cf9b66f4e0
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Tue May 6 17:44:15 2025 -0400
+
+    there was a bug with comments. fixed it and everything runs normally.
+
+commit 1b3fef0696402732dde7a5870e06ce4d5e13e7dd
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Tue May 6 17:31:10 2025 -0400
+
+    finished refactoring
+
+commit 5b97a1eef14137d5e43de72822400f4a14f23fda
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Tue May 6 17:26:29 2025 -0400
+
+    finished refactoring
+
+commit bfc14d08aa4b251c9c20a04efd37c6861b8a529d
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Tue May 6 17:22:34 2025 -0400
+
+    refactored background image.
+
+commit 31337e47ea5a28621c99aa5184fe20d50c54a800
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Tue May 6 16:14:02 2025 -0400
+
+    Added W.set_text.
+
+commit 32496f29d8bbbcde95b5eb01b85b488fe8df6bfc
+Merge: 57f291d 4784402
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Tue May 6 15:25:31 2025 -0400
+
+    Merged Reshi's code with mine.
+
+commit 57f291dab00a305e60bb1eab2edf70d8014c6ba3
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Tue May 6 15:12:06 2025 -0400
+
+    finished refactoring 5 buttons. might refactor background image...
+
+commit 47844029211b41de861ead850a201391292d2b7c
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Tue May 6 15:11:21 2025 -0400
+
+    Added feature that close the unnecessary windows.
+
+commit b5b4a5795606597194a230791b6de20a6be36634
+Author: Raman Khanal <rk677@cornell.edu>
+Date:   Mon May 5 14:48:45 2025 -0400
+
+    Implemented Initial Test Cases
+    
+    - Tests for Interactable
+    - Tests for Inventory
+    - Tests for Tool
+    - Tests for Puzzle
+
+commit 7f17c49a36c68337522330ca41d738183cecbc35
+Merge: 69835ac d2f1339
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Mon May 5 14:01:59 2025 -0400
+
+    Refactored left and right arrows.
+
+commit d2f1339cf0bf52d2ccf92dec88b73b76a7667a79
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Mon May 5 13:59:22 2025 -0400
+
+    made ocmalformat work for this branch
+
+commit 69835ac47b256b36740953f21e1e639f840f176c
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Mon May 5 13:57:35 2025 -0400
+
+    Refactored left and right buttons.
+
+commit ef1fcbc050fb9a2ccda5c8c4dab41496d8014894
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Mon May 5 13:49:58 2025 -0400
+
+    Changed some values of the images
+
+commit 0ede1c05605c7ae703b5c6766a6cd0f924da1a16
+Merge: c932797 34cdb3e
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Mon May 5 13:20:08 2025 -0400
+
+    Merge branch 'test123' of github.coecis.cornell.edu:rn335/final-project into test123
+
+commit c932797c314ac50f0de5e03c748cd9f08a8fb5fa
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Mon May 5 13:17:05 2025 -0400
+
+    refactored the code a bit
+
+commit 34cdb3e710cc9adf6433265be14f56b1e111e045
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Mon May 5 12:41:45 2025 -0400
+
+    changed door location.
+
+commit d2ef1da96fc5f64ba7bc1a6196e582e1b0492c6e
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Mon May 5 03:39:37 2025 -0400
+
+    implemented room 2 + added home_page () back
+
+commit 409881c6ad48ae85a537e57dd4b573c973f99e83
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Mon May 5 03:38:59 2025 -0400
+
+    implemented room 2
+
+commit 2a30daae790a1676741287aa50a1711a89631147
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Mon May 5 02:34:33 2025 -0400
+
+    Added home page back.
+
+commit 6e77d4582e7c7ce8f10f3e2d5e08742c6e317f41
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Mon May 5 02:33:06 2025 -0400
+
+    Added hints and inventory feature
+
+commit efc5b4a1a50fba68300a792eb89baa92787516cf
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Mon May 5 02:27:15 2025 -0400
+
+    Added hint button
+
+commit cd8d074e69b4e92b594c1340b4a2fef728919700
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Mon May 5 02:03:16 2025 -0400
+
+    finished implementing button objects to all 4 rooms.
+
+commit 887da4ddaca137cc48c15f115e592e7caf390604
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Mon May 5 01:52:54 2025 -0400
+
+    implemented room_one_south.
+
+commit a5f844a128773b0f2388a4172587fd711b13129b
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Mon May 5 01:44:18 2025 -0400
+
+    implemented room_one_wall_east.
+
+commit e874ce1cf5c5f6d18639cad565beb4106ae6c3c9
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Mon May 5 01:35:24 2025 -0400
+
+    implemented room_one_wall_north.
+
+commit b5e1687a122e3f000fa680ea945efdb93aa15db6
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Mon May 5 00:02:54 2025 -0400
+
+    added background implementation, left and right arrow functionality.
+
+commit 5c592655b7d9fbc8d8ab9cd53eb75f9aef87350f
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Sun May 4 13:21:58 2025 -0400
+
+    added buttons for everything needed.
+
+commit 305a88572eed470187b0b9e7b13b996fb81d58d5
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Fri May 2 16:18:18 2025 -0400
+
+    Added more to main and changed yaml file
+
+commit 6ac250fba10a2e8cad37f909fe699103b7b10183
+Author: Raman Khanal <rk677@cornell.edu>
+Date:   Fri May 2 14:38:39 2025 -0400
+
+    Fixed Documentation for all lib files.
+    
+    - Removed some previous code that was no longer needed in some files.
+    - Ensured proper documentation for almost all functions.
+
+commit c7913921d28f86acfd7ec25461c18a9a8d98eeda
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Fri May 2 13:43:49 2025 -0400
+
+    Changed some stuff in ml files and started main
+    
+    - Added the main intizlier.
+    
+    - Started the intizlier for the center room
+
+commit d8c05575b284a36c8efef1640c3a3fde914357f3
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Sun Apr 20 16:31:59 2025 -0400
+
+    Added walls and changed the other ml and mli files
+
+commit cea3a90b79e8483275d2a7b6fb61b5dae09cee8b
+Author: pa373 <pa373@cornell.edu>
+Date:   Sun Apr 20 15:56:55 2025 -0400
+
+    created new type: interactable
+
+commit 3e50eba6c628ef20b5f70e05b74ffbf930ee97a1
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Wed Apr 2 13:48:09 2025 -0400
+
+    Added links used for citations.
+
+commit 41b5adee310b5769a94d2d29b536ce16af634f8b
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Wed Apr 2 13:47:26 2025 -0400
+
+    Finished intro scenes
+
+commit 952afc104286b7f7028980bb9c7f586e1e3eb681
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Wed Apr 2 13:11:50 2025 -0400
+
+    Finished third intro scene
+
+commit f382917e9d306e2f119dd081d934c12a75fc62dd
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Wed Apr 2 00:13:30 2025 -0400
+
+    Finished first and second intro scenes.
+
+commit 208d4dc4e589f50049434ce3def09f9f65572efd
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Fri Mar 28 20:20:54 2025 -0400
+
+    added video link
+
+commit 66215df3d55c25cf5f4fdbd61f0486e18a5e5285
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Fri Mar 28 19:20:03 2025 -0400
+
+    Found and fixed another small bug in programe loop
+
+commit baba373132cccfee8fb2d86d4fb4bdf0121c294b
+Merge: 3b31186 33fa560
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Fri Mar 28 19:16:53 2025 -0400
+
+    Merge branch 'main' of github.coecis.cornell.edu:rn335/final-project
+
+commit 3b31186d2c1d03dafed6e2a33c594d7f053d0ed9
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Fri Mar 28 19:16:02 2025 -0400
+
+    fixed a bug in main
+
+commit 33fa560e1091ca316c505528051dbf8e437c088d
+Author: pa373 <pa373@cornell.edu>
+Date:   Fri Mar 28 19:12:37 2025 -0400
+
+    spellcheck
+
+commit e3fc4017d2ba0642f58dd004fa0720a3c47dd2b4
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Fri Mar 28 13:33:10 2025 -0400
+
+    Used the libaries that Raman implemented to
+    restructure main
+    
+    - altered puzzles slightly to help with something
+
+commit 053bcd108fa8b28ea8a6d30f119fcedb245d898b
+Merge: 31a13ce 956fad2
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Fri Mar 28 04:47:18 2025 -0400
+
+    Added INSTALL.md file.
+
+commit 31a13cecea17235f0de8846246c3531c809d1136
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Fri Mar 28 04:44:22 2025 -0400
+
+    Added INSTALL.md file
+
+commit 92b55a82f0b212c507002a1b66e4263dfe6757d6
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Fri Mar 28 04:40:34 2025 -0400
+
+    Added music and adjusted background noise.
+    -Need to adjust text for storyline.
+
+commit 956fad2cd052c32814e5807ae8a0b51588571387
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Thu Mar 27 21:42:04 2025 -0400
+
+    -Added AUTHORS and the YAML file
+
+commit a0a2335fdca29363eb78e0c7947f19869ce2402d
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Thu Mar 27 20:35:06 2025 -0400
+
+    Added second slide to introduce for storyline.
+    -Added structure for the second slide.
+
+commit 413971f38235e7c3c1f2bc5424f538f560490a4d
+Author: Raman Khanal <rk677@cornell.edu>
+Date:   Thu Mar 27 17:12:53 2025 -0400
+
+    Implemented Room Functionality
+    
+    - Defined an abstracted room in room.mli
+    - Implemented basic room functionality in room.ml
+
+commit f7cfe9de3870d92f1fa53f98102a05e3eaa72fe6
+Author: Raman Khanal <rk677@cornell.edu>
+Date:   Thu Mar 27 12:46:35 2025 -0400
+
+    Implemented Puzzle Functionality
+    
+    - Defined an abstracted puzzle in puzzle.mli
+    - Implemented basic puzzle functionality in puzzle.ml
+
+commit 9b3fc5f6719cc2f6ab89009a1170048c7af4a2e6
+Author: Raman Khanal <rk677@cornell.edu>
+Date:   Thu Mar 27 12:22:24 2025 -0400
+
+    Implemented Inventory Functionality
+    
+    - Defined an abstracted inventory in inventory.mli
+    - Implemented basic inventory functionality in inventory.ml
+
+commit 0076aaf2d17d846c9d33508c76746e4876a38388
+Author: Raman Khanal <rk677@cornell.edu>
+Date:   Thu Mar 27 12:05:47 2025 -0400
+
+    Implemented Tool functionality
+    
+    - Defined an abstracted tool in tool.mli
+    - Implemented tool functionality in tool.ml
+
+commit 8d9c0344bee9bbb9dd5261f9bc33e56a2e41f411
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Wed Mar 26 18:04:56 2025 -0400
+
+    Home page is done.
+    -need to figure out how to make background for buttons transparent.
+
+commit cbe179f2103c7d7b2d228663aa19adaa5ec115ed
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Wed Mar 26 15:53:37 2025 -0400
+
+    Background image and title complete.
+    -Just have to reconfigure buttons
+
+commit f6699791c6407b439084da02183b32d8ad88fd1e
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Wed Mar 26 15:14:22 2025 -0400
+
+    Improved the main.
+    
+    - added a timer after every print statment in the
+    intro
+    
+    - working on how to implment chocies.
+
+commit 07326c253a948f3dc4025faa5cb2308fd3935b74
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Wed Mar 26 11:45:06 2025 -0400
+
+    Basic template for home page
+
+commit 60c2dfe15b696b75e3a4cceeb30dc27e874c8478
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Tue Mar 25 13:11:27 2025 -0400
+
+    Just modified Pari's changes so that it works with
+    what I added
+
+commit b5ed439c2c1b4f0974592c29793d98665e11a485
+Merge: b9fbcf0 0dc1bc2
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Tue Mar 25 13:06:23 2025 -0400
+
+    Merge branch 'main' of github.coecis.cornell.edu:rn335/final-project
+
+commit b9fbcf058270ea5c47cd50d3a8f120df3461bd31
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Tue Mar 25 13:04:28 2025 -0400
+
+    Start working on the main game look
+    
+    - added the introduction and user response
+    
+    - added .ocamlformat file to formate everything
+
+commit 0dc1bc2af22d869554bbfeefc623ba969d1bd8a1
+Merge: 4b20c85 a17dfe3
+Author: pa373 <pa373@cornell.edu>
+Date:   Sat Mar 22 18:37:49 2025 -0400
+
+    Merge branch 'main' of github.coecis.cornell.edu:rn335/final_project
+
+commit 4b20c85e2d78e41b5d808043ef7dbc0ae81aaa70
+Author: pa373 <pa373@cornell.edu>
+Date:   Sat Mar 22 18:37:43 2025 -0400
+
+    slight menu function implementation
+
+commit a17dfe381249ef61139d21363bf63148341afc14
+Merge: c91a000 c8c7bc6
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Sat Mar 22 18:25:13 2025 -0400
+
+    Merge branch 'main' of github.coecis.cornell.edu:rn335/final-project
+
+commit c8c7bc61d7f559355d4d202fe937f32cf5238b3f
+Author: pa373 <pa373@cornell.edu>
+Date:   Sat Mar 22 18:23:34 2025 -0400
+
+    test
+
+commit c91a000fae7f4ec365c9e7d58cfcb5a88b8f6fdf
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Sat Mar 22 18:23:16 2025 -0400
+
+    Testing things for mergers
+
+commit be1e7f076df4cac762ddbb4ac4a6cd7a81e568b4
+Author: pa373 <pa373@cornell.edu>
+Date:   Sat Mar 22 18:20:53 2025 -0400
+
+    menu function
+
+commit cad51caa9eaf2701fd57b25fe5c4e75cd34516f6
+Merge: 66df5b9 7febdc5
+Author: pa373 <pa373@cornell.edu>
+Date:   Sat Mar 22 18:18:31 2025 -0400
+
+    Merge branch 'main' of github.coecis.cornell.edu:rn335/final_project
+
+commit 66df5b9bcceba3ff66fa994fdefb549146c703a2
+Author: pa373 <pa373@cornell.edu>
+Date:   Sat Mar 22 18:13:49 2025 -0400
+
+    undo
+
+commit a9f1cdabcdded95d8189c748c118b9c0aaca2b0e
+Author: pa373 <pa373@cornell.edu>
+Date:   Sat Mar 22 18:12:32 2025 -0400
+
+    menu function
+
+commit 7febdc530e770e038026e6a28060568d9ceb55c6
+Author: Raman Khanal <rk677@cornell.edu>
+Date:   Mon Mar 10 16:51:17 2025 -0400
+
+    Adding name to README
+
+commit c59faed2e5591295959fe3d92e28f54304832268
+Author: Ahlaam Sebri <ans264@cornell.edu>
+Date:   Sun Mar 9 14:01:12 2025 -0400
+
+    Ahlaam added to README file.
+
+commit 7231467cd244cc205210a11a992189cb36016e7a
+Author: pa373 <pa373@cornell.edu>
+Date:   Sat Mar 8 15:55:42 2025 -0500
+
+    Add name to README
+
+commit fd590042eb473739c0dc8116f0404f8090d5c28e
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Sat Mar 8 15:53:11 2025 -0500
+
+    Createing and adding my name to the README file.
+
+commit 767a4977a6c4db2af01144d215e68d472d697197
+Author: Reshi Neupane <rn335@cornell.edu>
+Date:   Sat Mar 8 15:41:01 2025 -0500
+
+    Initial commit

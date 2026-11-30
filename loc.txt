@@ -1,0 +1,6 @@
+Hi. Our program is a 2D escape room with majority of our code in the main file
+using GUIs. We tested our GUIs with playing through the game and making sure
+that the button selected is doing the correct actions.
+
+With this in mind, our testing file only tests the backend aspects which is roughly
+400 lines of code. Thank you for reading this and taking it into consideration! 
